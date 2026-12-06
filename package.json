@@ -1,0 +1,12 @@
+{
+  "name": "voicebridge",
+  "version": "1.0.0",
+  "description": "VoiceBridge – AI-Powered Voice Communication for People Who Cannot Speak",
+  "scripts": {
+    "frontend": "npm run dev --prefix frontend",
+    "install:all": "npm install --prefix frontend && npm install --prefix functions",
+    "build": "npm run build --prefix frontend",
+    "deploy": "npm run build && firebase deploy"
+  },
+  "private": true
+}

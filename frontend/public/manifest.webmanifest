@@ -1,0 +1,34 @@
+{
+  "name": "VoiceBridge — Every voice deserves to be heard",
+  "short_name": "VoiceBridge",
+  "description": "Free, offline-first AAC communication with English, Hindi and Marathi speech.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#0f766e",
+  "orientation": "any",
+  "categories": ["health", "education", "accessibility"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Talk",
+      "short_name": "Talk",
+      "url": "/",
+      "description": "One-tap needs board"
+    },
+    {
+      "name": "Body & Pain",
+      "short_name": "Body",
+      "url": "/#body",
+      "description": "Show where it hurts"
+    }
+  ]
+}
